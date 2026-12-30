@@ -93,7 +93,7 @@ dialog.menu{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;ma
 
 /* then / now */
 .tn{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:var(--rc);background:var(--deep);touch-action:pan-y;--x:50%}
-.tn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tn .b{clip-path:inset(0 0 0 var(--x))}
+.tn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tn .b{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
 .tn::after{content:"";position:absolute;inset:0 auto 0 var(--x);width:4px;margin-left:-2px;background:#fff}
 .tn input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3;direction:ltr}
 .tn .k{position:absolute;top:50%;left:var(--x);width:56px;height:56px;margin:-28px;border-radius:50%;background:#fff;color:var(--deep);display:grid;place-items:center;z-index:2;pointer-events:none}
