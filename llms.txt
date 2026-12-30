@@ -1,0 +1,60 @@
+# أشياء لا تعرفها عن القصيم
+
+> دليل مستقل عن القصيم في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://qassim.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [وين تروح في بريدة](https://qassim.naifalduraywish.com/buraydah.html): الصبح أسواق، والظهر متاحف، والليل بين النخل.
+- [وين تروح في عنيزة](https://qassim.naifalduraywish.com/unaizah.html): يومها يبدأ بفطور مزرعة ويخلص تحت النخل.
+- [القصيم ليوم أو يومين](https://qassim.naifalduraywish.com/one-day.html): بريدة الصبح، وعنيزة المسا.
+- [أوقات وأسعار أماكن القصيم السياحية في جدول واحد](https://qassim.naifalduraywish.com/hours-tickets.html): أغلب الأماكن مجانية أو بلا تذكرة منشورة، والمشكلة في الأوقات.
+- [مطاعم شعبية في القصيم](https://qassim.naifalduraywish.com/qassim-food.html): جريش وقرصان ومرقوق، ومتى تطلب كل واحد.
+- [وين تفطر في بريدة وعنيزة](https://qassim.naifalduraywish.com/breakfast.html): من كبدة الفجر إلى فطور تحت النخل.
+- [كافيهات القصيم](https://qassim.naifalduraywish.com/cafes.html): محمصة، أو جلسة نخل، أو بيت نجدي.
+- [وين تروح مع العيال في القصيم](https://qassim.naifalduraywish.com/farms-kids.html): نخل وحيوانات وألعاب، وأنت تكمل قهوتك.
+- [الكليجا](https://qassim.naifalduraywish.com/klija.html): قرص بر محشو دبس، ويصلح هدية ترجع بها.
+- [أحسن وقت لزيارة القصيم](https://qassim.naifalduraywish.com/best-time.html): الشتاء للبر، وآخر الصيف للتمر.
+- [كيف توصل القصيم](https://qassim.naifalduraywish.com/getting-there.html): 330 كيلومترًا من الرياض، والقطار أسرع.
+- [طريق الحج البصري في القصيم](https://qassim.naifalduraywish.com/hajj-road.html): خمس محطات تقدر تتبعها اليوم بالسيارة.
+
+## معالم
+- [بيت البسام وسوق المسوكف في عنيزة](https://qassim.naifalduraywish.com/bassam-musawkaf.html): بيت طين من 30 غرفة، وسوق شعبي بجنبه رجع بعد ما انهدم.
+- [متنزه الغضا في عنيزة](https://qassim.naifalduraywish.com/ghada-park.html): رمل وشجر بلا شوك، زرعه أهل عنيزة وحرسوه.
+- [بحيرة العوشزية في عنيزة](https://qassim.naifalduraywish.com/awshaziyah-lake.html): ماء بعد المطر، وملح أبيض إذا طال الصيف.
+- [سوق تمور بريدة ومدينة التمور](https://qassim.naifalduraywish.com/buraydah-dates-city.html): المزاد مع الشروق، واللي يجي الظهر يفوته.
+- [سوق الإبل في بريدة ومتحف العقيلات](https://qassim.naifalduraywish.com/camel-market.html): سوق للإبل، ومتحف يقول لك وين كانت تروح.
+- [برج الشنانة في الرس](https://qassim.naifalduraywish.com/shinanah-tower.html): مرقب طين كان يصعده أحدّ أهل البلدة نظرًا.
+- [الرس](https://qassim.naifalduraywish.com/rass.html): قلعة بناها رجل حلم بها صغيرًا، ومدينة صمدت لحصار.
+- [المذنب](https://qassim.naifalduraywish.com/mithnab.html): مدرسة وسجن جار بجار، وسوق يصحى يوم الجمعة.
+- [بلدة الخبراء التراثية في رياض الخبراء](https://qassim.naifalduraywish.com/khabra.html): أربعة شوارع وساحة واحدة، وباب اسمه كركوك.
+- [البكيرية](https://qassim.naifalduraywish.com/bukayriyah.html): بيت إمارة، ومجلس قهوة مفتوح، وجبل يُطلع قبل الشروق.
+- [صخرة عنترة في عيون الجواء](https://qassim.naifalduraywish.com/antara-rock.html): ديار «يا دار عبلة بالجواء تكلمي».
+- [غرب القصيم](https://qassim.naifalduraywish.com/west-qassim.html): صخر أحمر ونقوش قديمة على طريق المدينة.
+
+## فصول الدليل
+- [الرئيسية](https://qassim.naifalduraywish.com/): واجهة الدليل وفهرس الفصول
+- [أسئلة عن القصيم](https://qassim.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم القصيم](https://qassim.naifalduraywish.com/landmarks.html): 26 معلمًا بقصصها
+- [محافظات القصيم](https://qassim.naifalduraywish.com/towns.html): المسافات ووش في كل محافظة
+- [الرمل والوادي](https://qassim.naifalduraywish.com/nature.html): الأودية والجبال والنبات
+- [وين تاكل وتتقهوى](https://qassim.naifalduraywish.com/eat.html): 52 مكانًا للأكل والقهوة
+- [السفرة القصيمية](https://qassim.naifalduraywish.com/food.html): 21 صنفًا ومكوناتها
+- [الناس والصنعة](https://qassim.naifalduraywish.com/people.html): الحرف والعادات والكلمات
+- [الناس والعلم والرياضة](https://qassim.naifalduraywish.com/society.html): الأندية والمدارس والأدباء
+- [الحكاية](https://qassim.naifalduraywish.com/story.html): 25 محطة في تاريخ القصيم
+- [الأرض والتاريخ](https://qassim.naifalduraywish.com/history.html): معنى الاسم والموقع والماء
+- [أشياء لا تعرفها](https://qassim.naifalduraywish.com/secrets.html): 28 معلومة قصيرة
+- [القصيم بالأرقام](https://qassim.naifalduraywish.com/numbers.html): 14 رقمًا بمصادرها
+- [المسارات](https://qassim.naifalduraywish.com/routes.html): ست خطط جاهزة
+- [الجديد والفعاليات](https://qassim.naifalduraywish.com/new.html): المهرجانات بتواريخها
+- [صُنع في القصيم](https://qassim.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [قبل ما تجي](https://qassim.naifalduraywish.com/before.html): النقل والجو والتصاريح
+- [الجولة](https://qassim.naifalduraywish.com/tour.html): أرض القصيم من فوق
+- [رحلتك](https://qassim.naifalduraywish.com/trip.html): رتبها حسب وقتك
+- [عن الدليل](https://qassim.naifalduraywish.com/about.html): المصادر وحقوق الصور
