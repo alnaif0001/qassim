@@ -58,3 +58,4 @@
 - [الجولة](https://qassim.naifalduraywish.com/tour.html): أرض القصيم من فوق
 - [رحلتك](https://qassim.naifalduraywish.com/trip.html): رتبها حسب وقتك
 - [عن الدليل](https://qassim.naifalduraywish.com/about.html): المصادر وحقوق الصور
+- [سياسة الموقع](https://qassim.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
